@@ -1,6 +1,6 @@
 cask "ulanzi-mate" do
-  version "1.0"
-  sha256 "68332a8f4b62e8e804f88dcb98f388e7047c7b2ee9bc0d6478dffefc7217fba1"
+  version "1.1"
+  sha256 "effff6b6465d9c748237dfb84200e117c6b3616367f1e4eb42335619d88ddcb6"
 
   url "https://github.com/bemble/ulanzi-mate/releases/download/v#{version}/Ulanzi-Mate-#{version}.zip"
   name "Ulanzi Mate"
